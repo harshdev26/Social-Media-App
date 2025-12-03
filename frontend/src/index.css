@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* basic customizations */
+html, body, #root { height: 100%; }
+body { background: #0f172a; color: #edf2f7; }
